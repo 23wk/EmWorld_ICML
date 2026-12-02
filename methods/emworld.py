@@ -46,7 +46,7 @@ class FlowEncoder(nn.Module):
         logvar = torch.stack(logvar_list, dim=1)  # (B,T-1,feat_dim)
         return v, logvar
         
-class WFP_DUCT(BaseLearner):
+class EMWORLD(BaseLearner):
     remove_keys = ['vit_backbone.head', 'fc.']
 
     def __init__(self, args):
